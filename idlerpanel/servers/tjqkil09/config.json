@@ -1,0 +1,12 @@
+{
+  "id": "tjqkil09",
+  "name": "acb",
+  "node": "localhost",
+  "soft": "papermc",
+  "owner": "admin",
+  "memory": 1024,
+  "cpu": 50,
+  "disk": 2048,
+  "status": "Stopped",
+  "createdAt": "2025-10-05"
+}

@@ -1,0 +1,4 @@
+[06:31:48] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.7+6-LTS; Microsoft Microsoft-11369942) on Linux 6.8.0-1030-azure (amd64)
+[06:31:48] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.8-60-main@29c8822 (2025-09-06T21:49:13Z) for Minecraft 1.21.8
+[06:31:48] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[06:31:48] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
